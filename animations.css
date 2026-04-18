@@ -1,0 +1,47 @@
+/* =========================
+   Base Hidden State
+========================= */
+
+.animate {
+  opacity: 0.5;
+  transition-property: opacity, transform;
+  transition-duration: var(--duration, 0.8s);
+  transition-timing-function: var(--ease, ease);
+  transition-delay: var(--delay, 0s);
+  will-change: opacity, transform;
+}
+
+.animate.show {
+  opacity: 1;
+}
+
+/* =========================
+   Animation Types
+========================= */
+
+/* Fade */
+.fade { transform: none; }
+
+/* Slide */
+.slide-up    { transform: translateY(40px); }
+.slide-down  { transform: translateY(-40px); }
+.slide-left  { transform: translateX(60px); }
+.slide-right { transform: translateX(-60px); }
+
+/* Zoom */
+.zoom-in  { transform: scale(0.8); }
+.zoom-out { transform: scale(1.2); }
+
+/* Rotate */
+.rotate { transform: rotate(-8deg) scale(0.95); }
+
+/* When visible */
+.animate.show.slide-up,
+.animate.show.slide-down,
+.animate.show.slide-left,
+.animate.show.slide-right,
+.animate.show.zoom-in,
+.animate.show.zoom-out,
+.animate.show.rotate {
+  transform: none;
+}

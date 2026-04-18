@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid & Flexbox Practice</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="animations.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="stylePt.css">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Qwigley&display=swap');
+</style>
+  
+
+</head>
+<body>
+
+
+<!-- Background Music -->
+<audio id="bg-music" loop>
+  <source src="Still the one.mp3" type="audio/mpeg">
+</audio>
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="img/herotxt.png" class="hero-img">
+  </section>
+
+
+<!--Our Story-->
+<section>
+  <div class="story-container">
+
+    <h3 class="animate zoom-in">Our Story</h3>
+
+    <div class="story-item">
+      <div class="story-img">
+        <img src="img/os1.jpg" class="animate zoom-in" alt="First meeting">
+      </div>
+      <div class="story-text animate slide-up">
+        <h3>How We Met</h3>
+        <p>
+          We first met at university, where friendship slowly turned into love. 
+          What started as simple conversations became a beautiful journey.
+        </p>
+      </div>
+    </div>
+
+    <div class="story-item reverse">
+      <div class="story-img">
+        <img src="img/os2.jpg" class="animate zoom-in" alt="Our journey">
+      </div>
+      <div class="story-text animate slide-up">
+        <h3>The Journey</h3>
+        <p>
+          Through laughter, challenges, and dreams, we built a strong bond 
+          filled with love and understanding.
+        </p>
+      </div>
+    </div>
+
+    <div class="story-item">
+      <div class="story-img">
+        <img src="img/os3.jpg" class="animate zoom-in" alt="Proposal">
+      </div>
+      <div class="story-text animate slide-up">
+        <h3>The Proposal</h3>
+        <p>
+          On a quiet beach at sunset, surrounded by waves and golden light, 
+          he asked the question that changed our lives forever 💍
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!--Date-->
+    <section class="date animate slide-up">
+        <img src="img/date.jpg" class="date-img">
+  </section>
+
+
+<!--Location-->
+<section class="venue">
+
+  <h2 class="venue-title animate zoom-in">Venue</h2>
+
+  <!-- Church -->
+  <div class="venue-item">
+
+    <div class="venue-text animate slide-right">
+      <h3>Church</h3>
+      <p><strong>St. Sebastian’s Church – Moratuwa</strong></p>
+      <p>
+        The ceremony will begin at 10:00 AM. Kindly arrive early and be seated.
+      </p>
+    </div>
+
+    <div class="venue-map animate slide-left">
+      <iframe 
+        src="https://www.google.com/maps?q=St.+Sebastian’s+Church+Moratuwa&output=embed"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+  </div>
+
+
+  <!-- Hotel -->
+  <div class="venue-item reverse">
+
+    <div class="venue-text animate slide-left">
+      <h3>Reception</h3>
+      <p><strong>Hilton Colombo Residences</strong></p>
+      <p>
+        Join us for dinner, music, and celebration from 6:00 PM onwards.
+      </p>
+    </div>
+
+    <div class="venue-map animate slide-right">
+      <iframe 
+        src="https://www.google.com/maps?q=Hilton+Colombo+Residences&output=embed"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+  </div>
+
+</section>
+
+<!--Agenda-->
+
+<section>
+  <h1 class="animate zoom-in" >Agenda</h1>
+  <table class="timeline">
+  <tr>
+    <td class="left">
+      <img style="" class="animate slide-right" src="imgtd/1.png">
+    </td>
+
+         <!-- Center line column -->
+    <td class="center-line" rowspan="8"></td>
+
+    <td class="right animate slide-left">
+      10.00am<br>Ceramony
+    </td>
+  </tr>
+
+  <tr>
+    <td class="left text-right animate slide-right">
+      10.00 am<br>Starting of the Celibration
+    </td>
+    <td class="right">
+      <img id="ag" class="animate slide-left" src="imgtd/2.png">
+    </td>
+  </tr>
+
+  <tr>
+    <td class="left">
+      <img id="ag" class="animate slide-right" src="imgtd/3.png">
+    </td>
+    <td class="right animate slide-left">
+      11.00 am<br>Lunch
+    </td>
+  </tr>
+
+  <tr>
+    <td class="left text-right animate slide-right">
+      12.00 pm<br>Photos
+    </td>
+    <td class="right">
+      <img id="ag" class="animate slide-left" src="imgtd/4.png">
+    </td>
+  </tr>
+
+  <tr>
+    <td class="left">
+      <img id="ag" class="animate slide-right" src="imgtd/5.png">
+    </td>
+    <td class="right animate slide-left">
+      1.00 pm<br>Reception
+    </td>
+  </tr>
+
+  <tr>
+    <td class="left text-right animate slide-right">
+      2.00 pm<br>Dance
+    </td>
+    <td class="right">
+      <img id="ag" class="animate slide-left" src="imgtd/6.png">
+    </td>
+  </tr>
+</table>
+</section>  
+
+
+  
+<!-- 8. RSVP -->
+  <section class="section rsvp ">
+    <h3 class="animate zoom-in" >R.S.V.P</h3>
+    <form class="animate slide-up">
+      <input type="text" placeholder="Name" required />
+      <select>
+        <option>Will you attend?</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+
+      <input type="number" placeholder="Number of guests" />
+
+      <input type="text" placeholder="Meal preference" />
+      <textarea placeholder="Message"></textarea>
+
+      <button type="submit">Submit RSVP</button>
+      <br>
+    </form>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+  <div class="footer-container">
+
+    <h3>invitely</h3>
+
+
+
+    <div class="footer-social">
+
+      <a href="#" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+
+      <a href="#" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+
+      <a href="#" target="_blank">
+        <i class="fa-solid fa-globe"></i>
+      </a>
+
+    </div>
+
+    <p class="footer-copy">© 2026 invitely</p>
+
+  </div>
+</footer>
+<script src="script.js"></script>
+<script src="animations.js"></script>
+
+<script src="scriptPt.js"></script>
+</body>
+</html>
